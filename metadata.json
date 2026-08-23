@@ -1,0 +1,10 @@
+{
+  "name": "Remix Remix Android Wi-Fi File \u0026 App Transfer",
+  "description": "High-speed Wi-Fi and local network file and APK application transfer tool for Android and PC with QR code pairing, radar device discovery, and instant web sharing.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
